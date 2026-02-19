@@ -29,7 +29,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
     }, []);
 
     const handleClick = () => {
-        router.push(`/project/${project.id}`);
+        router.push(`/project?id=${project.id}`);
     };
 
     const handleMenuClick = (e: React.MouseEvent) => {

@@ -68,7 +68,7 @@ export default function CreateProjectWizard({ isOpen, onClose }: WizardProps) {
         onClose();
         setCurrentStep(0);
         setFormData(INITIAL_DATA);
-        router.push(`/project/${project.id}`);
+        router.push(`/project?id=${project.id}`);
     };
 
     const handleSkipAndCreate = () => {
