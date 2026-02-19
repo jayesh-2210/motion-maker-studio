@@ -62,3 +62,29 @@ export interface WizardFormData {
 }
 
 export type WizardStep = 'project' | 'path' | 'content' | 'style' | 'review' | 'create';
+
+export interface StylePreset {
+  id: string;
+  name: string;
+  category: 'realistic' | 'anime' | 'comic' | 'watercolor' | 'custom';
+  description: string;
+  promptPrefix: string;
+  colorPalette: string[];
+  referenceImageUrl?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface LipSyncProject {
+  id: string;
+  name: string;
+  characterName: string;
+  characterImageUrl?: string;
+  audioFileName?: string;
+  audioDataUrl?: string;
+  dialogueText: string;
+  status: 'draft' | 'processing' | 'complete' | 'error';
+  duration?: number;
+  createdAt: string;
+  updatedAt: string;
+}
